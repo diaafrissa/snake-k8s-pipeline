@@ -18,7 +18,7 @@ spec:
         - name: gitlab-registry-secret
       containers:
         - name: game-api
-          image: registry.gitlab.com/diaa.frissan.1-group/snake-game/game-api:7654bc27
+          image: registry.gitlab.com/diaa.frissan.1-group/snake-game/game-api:e3ccc9ae
           imagePullPolicy: Always
           ports:
             - containerPort: 8000

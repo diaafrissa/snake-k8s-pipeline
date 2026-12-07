@@ -18,7 +18,7 @@ spec:
         - name: gitlab-registry-secret
       containers:
         - name: frontend
-          image: registry.gitlab.com/diaa.frissan.1-group/snake-game/frontend:7654bc27
+          image: registry.gitlab.com/diaa.frissan.1-group/snake-game/frontend:e3ccc9ae
           imagePullPolicy: Always
           ports:
             - containerPort: 80
